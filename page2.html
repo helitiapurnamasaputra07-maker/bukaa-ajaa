@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Untuk Mala</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #ffc2d1, #c2e9fb);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .stars {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: url('stars.gif') repeat;
+      z-index: 0;
+      opacity: 0.3;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.8);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      max-width: 600px;
+      text-align: center;
+      z-index: 1;
+    }
+
+    .typing {
+      font-size: 1.2em;
+      color: #333;
+      white-space: pre-wrap;
+      text-align: left;
+      line-height: 1.5em;
+      min-height: 150px;
+    }
+
+    .btn-next {
+      margin-top: 30px;
+      padding: 12px 24px;
+      font-size: 1em;
+      background: #ff90b3;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .btn-next:hover {
+      background: #ff6fa2;
+    }
+  </style>
+</head>
+<body>
+  <body>
+  <audio autoplay loop hidden>
+    <source src="sempurna.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <div class="stars"></div>
+  <div class="box">
+    <div id="text" class="typing"></div>
+    <button class="btn-next" onclick="nextPage()">lanjuttt 💫</button>
+  </div>
+
+  <script>
+    const message = `hai, malaaa
+
+selamat happy girl friend day (eh tapi ini cuma temenan yaaa, jangan salah paham 😏)
+bukan nembak, bukan modus, cuma sedikit pengakuan kecil…
+bahwa kamu adalah salah satu cewe yg cukup beruntung karena hari ini, di tanggal yg katanya spesial ini, kamu masuk ke pikiranku walupun ga semua orang bisa sampai segitunya sii hehehe
+
+sebenernya aku bukan tipe yg ikut2 an hari kayak gini, tapi ya… untukmu, bolehlah agak keluar jalur dikit, gapapa kan?
+kamu itu… anehhhh, bisa cape tapi masih sempet bercanda, bisa sok cuek tapi keliatan sayang sama banyak hal, bisa bilang “aku biasa aja kok” tapi tetep keliatan bikin beda,
+dan anehnya lagi, kamu bikin aku nyaman ngobrol padahal aku paling susah akrab sama orang (sumpah ga boong)
+tapi yaaa, jangan gr dulu, ini hanya godaan, dan kamu harus digodain, ini cuma sedikit pengakuan…dari orang yang (ga tau kenapa) tetep nyimpen tempat buat kamu di sela2 hari2 nya
+
+jadi… selamat yaaa
+hari ini bukan cuma girlfriend day biasa, tapi juga hari di mana seorang cowo sok dingin yang biasanya gak sok manis juga pengen ngucapin sesuatu yang (maybe) gak akan dia ulang lagi.
+kalau suatu saat kamu ngerasa cape, bingung, atau sekadar pengen ketawa2… ya kamu tau harus ke siapa (asal jangan pas aku lagi makan mie ayam, itu doang batasnya)
+
+semoga kamu tetap dapat seseorang yang bisa liat kamu sebagaimana kamu pengen dilihat dan sebagaimana kamu pengen di treat.
+tapi kalau nanti kamu nyari yang agak ngeselin, tengil, tapi tulus dan gak drama, ya… coba tebak sendiri siapa
+
+Congratss gf day, mal
+kamu layak dapet ucapan ini, meskipun kamu bukan “gf ku (karena ya memang bukan hehe)”, tapi kamu tetap “a girl worth celebrating.”
+semoga kamu selalu mengagumkan dan semoga always jadi wujud lagu sempurna untukku 😉`;
+
+    let i = 0;
+    function typeWriter() {
+      if (i < message.length) {
+        document.getElementById("text").innerHTML += message.charAt(i);
+        i++;
+        setTimeout(typeWriter, 40);
+      }
+    }
+    typeWriter();
+
+    function nextPage() {
+      window.location.href = "page3.html"; // ganti sesuai file kamu
+    }
+  </script>
+</body>
+</html>
